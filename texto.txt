@@ -1,0 +1,28 @@
+Las tablas hash son estructuras de datos muy importantes en programación.
+Una tabla hash utiliza una función hash para mapear claves a valores.
+La función hash convierte cualquier clave en un índice numérico.
+Este índice se usa para acceder rápidamente a los datos almacenados.
+
+El HashMap es una implementación común de tabla hash en muchos lenguajes.
+HashMap permite operaciones de inserción, búsqueda y eliminación en tiempo O(1).
+Esto significa que estas operaciones son muy rápidas y eficientes.
+No importa cuántos elementos haya en el HashMap, la búsqueda toma el mismo tiempo.
+
+Las colisiones ocurren cuando dos claves diferentes producen el mismo hash.
+Para resolver colisiones, existen varios métodos como el encadenamiento.
+El encadenamiento usa listas enlazadas para almacenar múltiples valores en la misma posición.
+Otro método es el direccionamiento abierto que busca otra posición disponible.
+
+El HashSet es similar al HashMap pero solo almacena claves sin valores.
+Se utiliza cuando necesitamos verificar rápidamente si un elemento existe.
+LinkedHashMap mantiene el orden de inserción de los elementos.
+TreeMap almacena los elementos ordenados por sus claves.
+
+Las aplicaciones de las tablas hash son numerosas en informática.
+Se usan en bases de datos para indexación rápida de registros.
+Los compiladores usan tablas hash para la tabla de símbolos.
+Los navegadores web usan cachés implementadas con tablas hash.
+Los sistemas operativos usan tablas hash para gestionar procesos y memoria.
+
+En conclusión, las tablas hash son fundamentales para el desarrollo de software eficiente.
+Su capacidad de acceso en tiempo constante las hace indispensables en programación moderna.
